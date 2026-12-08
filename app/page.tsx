@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Diya, Mandala, Toran, LotusDivider, GaneshaLine } from "@/components/ornaments";
+import { FlipCard } from "@/components/FlipCard";
 
 function HeroCard() {
   return (
@@ -88,58 +89,6 @@ const FEATURES = [
     icon: "qr",
   },
 ];
-
-function FeatureIcon({ name }: { name: string }) {
-  const common = "w-6 h-6";
-  switch (name) {
-    case "rupee":
-      return (
-        <svg viewBox="0 0 24 24" className={common} fill="none" stroke="currentColor" strokeWidth="1.6">
-          <path d="M7 4h10M7 9h10M15 4c0 4-3.5 5-8 5l9 10" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      );
-    case "gift":
-      return (
-        <svg viewBox="0 0 24 24" className={common} fill="none" stroke="currentColor" strokeWidth="1.6">
-          <rect x="4" y="9" width="16" height="11" rx="1.5" />
-          <path d="M4 13h16M12 9v11M12 9C9 9 7.5 7.8 7.5 6.3 7.5 5 8.6 4 9.8 4 11.4 4 12 6 12 9Zm0 0c3 0 4.5-1.2 4.5-2.7C16.5 5 15.4 4 14.2 4 12.6 4 12 6 12 9Z" strokeLinejoin="round" />
-        </svg>
-      );
-    case "check":
-      return (
-        <svg viewBox="0 0 24 24" className={common} fill="none" stroke="currentColor" strokeWidth="1.6">
-          <circle cx="12" cy="12" r="8.5" />
-          <path d="m8 12.5 2.7 2.7L16.5 9" strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-      );
-    case "calendar":
-      return (
-        <svg viewBox="0 0 24 24" className={common} fill="none" stroke="currentColor" strokeWidth="1.6">
-          <rect x="4" y="5.5" width="16" height="15" rx="1.5" />
-          <path d="M4 10.5h16M8 3.5v4M16 3.5v4" strokeLinecap="round" />
-          <circle cx="9" cy="14.5" r="1" fill="currentColor" stroke="none" />
-          <circle cx="12.5" cy="14.5" r="1" fill="currentColor" stroke="none" />
-          <circle cx="16" cy="17.5" r="1" fill="currentColor" stroke="none" />
-        </svg>
-      );
-    case "lotus":
-      return (
-        <svg viewBox="0 0 24 24" className={common} fill="none" stroke="currentColor" strokeWidth="1.6">
-          <path d="M12 20c-4 0-7-2.8-7-6.2 3 0 5.2 1.2 6.4 3.1C11.6 13.9 11 10.8 12 8c1 2.8.4 5.9.6 8.9 1.2-1.9 3.4-3.1 6.4-3.1C19 17.2 16 20 12 20Z" strokeLinejoin="round" />
-          <path d="M12 8c-1.8-1.6-2-4-.8-6 1.4 1.8 1.6 4 .8 6Z" strokeLinejoin="round" />
-        </svg>
-      );
-    default:
-      return (
-        <svg viewBox="0 0 24 24" className={common} fill="none" stroke="currentColor" strokeWidth="1.6">
-          <rect x="4" y="4" width="6.5" height="6.5" rx="1" />
-          <rect x="13.5" y="4" width="6.5" height="6.5" rx="1" />
-          <rect x="4" y="13.5" width="6.5" height="6.5" rx="1" />
-          <rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1" />
-        </svg>
-      );
-  }
-}
 
 export default function Home() {
   return (
@@ -243,24 +192,28 @@ export default function Home() {
       </section>
 
       {/* ---------- How it works ---------- */}
-      <section id="how" className="mx-auto max-w-6xl px-4 sm:px-6 py-20 sm:py-24">
+      {/* Mobile: compact and centered so the whole section fits one phone screen. */}
+      <section
+        id="how"
+        className="scroll-mt-16 mx-auto flex min-h-[calc(100dvh-4rem)] max-w-6xl flex-col justify-center px-4 py-5 sm:px-6 sm:py-10 md:min-h-0 md:block md:py-20 lg:py-24"
+      >
         <div className="text-center">
-          <h2 className="font-display text-3xl sm:text-4xl text-maroon">How it works</h2>
-          <LotusDivider className="mt-4 text-gold" />
+          <h2 className="font-display text-2xl text-maroon sm:text-3xl md:text-4xl">How it works</h2>
+          <LotusDivider className="mt-2 text-gold md:mt-4" />
         </div>
-        <div className="mt-12 grid md:grid-cols-3 gap-6">
+        <div className="mt-3 grid gap-2.5 sm:mt-4 sm:gap-3 md:mt-12 md:grid-cols-3 md:gap-6">
           {STEPS.map((s, i) => (
             <div
               key={s.n}
-              className={`relative rounded-2xl border border-gold/30 bg-white/70 p-7 shadow-sm hover:shadow-md transition-shadow fade-up-${i + 1}`}
+              className={`relative rounded-xl border border-gold/30 bg-white/70 p-3 shadow-sm transition-shadow hover:shadow-md sm:p-4 md:rounded-2xl md:p-7 fade-up-${i + 1}`}
             >
-              <div className="flex items-center gap-3">
-                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-maroon font-display text-xl text-gold-soft">
+              <div className="flex items-center gap-2.5 md:gap-3">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-maroon font-display text-sm text-gold-soft sm:h-8 sm:w-8 md:h-10 md:w-10 md:text-xl">
                   {s.n}
                 </span>
-                <h3 className="font-display text-xl text-maroon">{s.title}</h3>
+                <h3 className="font-display text-sm text-maroon md:text-xl">{s.title}</h3>
               </div>
-              <p className="mt-4 leading-relaxed text-ink-soft">{s.body}</p>
+              <p className="mt-1.5 text-xs leading-snug text-ink-soft sm:mt-2 md:mt-4 md:text-base md:leading-relaxed">{s.body}</p>
               {i < 2 && (
                 <span className="hidden md:block absolute top-1/2 -right-4 -translate-y-1/2 text-gold text-2xl">❯</span>
               )}
@@ -270,24 +223,26 @@ export default function Home() {
       </section>
 
       {/* ---------- Why ---------- */}
-      <section id="why" className="bg-white/60 border-y border-gold/20">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 py-20 sm:py-24">
+      {/* Mobile: 2 columns x 3 rows, all six cards in one phone screen,
+          gutters between rows and columns, tap to flip for the full text. */}
+      <section id="why" className="scroll-mt-16 border-y border-gold/20 bg-white/60">
+        <div className="mx-auto flex min-h-[calc(100dvh-4rem)] max-w-6xl flex-col px-3 py-5 sm:px-6 sm:py-10 md:min-h-0 md:block md:py-20 lg:py-24">
           <div className="text-center">
-            <h2 className="font-display text-3xl sm:text-4xl text-maroon">Why couples love Shagun</h2>
-            <LotusDivider className="mt-4 text-gold" />
-            <p className="mt-4 max-w-2xl mx-auto text-ink-soft">
-              The first registry built the Indian way — not a copy of American wedding sites.
+            <h2 className="font-display text-2xl text-maroon sm:text-3xl md:text-4xl">Why couples love Shagun</h2>
+            <LotusDivider className="mt-2 text-gold md:mt-4" />
+            <p className="mt-2 hidden max-w-2xl mx-auto text-ink-soft md:mt-4 md:block">
+              The first registry built the Indian way — not a copy of American wedding sites. Tap a card to flip it.
             </p>
           </div>
-          <div className="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="mt-3 grid flex-1 grid-cols-2 grid-rows-[repeat(3,minmax(6rem,1fr))] gap-2.5 sm:mt-4 sm:gap-3 md:mt-12 md:grid-cols-3 md:auto-rows-auto md:gap-6">
             {FEATURES.map((f, i) => (
-              <div key={f.title} className={`rounded-2xl bg-cream border border-gold/25 p-6 shadow-sm fade-up-${(i % 3) + 1}`}>
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-maroon text-gold-soft">
-                  <FeatureIcon name={f.icon} />
-                </span>
-                <h3 className="mt-4 font-bold text-lg text-maroon">{f.title}</h3>
-                <p className="mt-2 leading-relaxed text-sm text-ink-soft">{f.body}</p>
-              </div>
+              <FlipCard
+                key={f.title}
+                title={f.title}
+                body={f.body}
+                icon={f.icon}
+                className={`fade-up-${(i % 3) + 1}`}
+              />
             ))}
           </div>
         </div>
