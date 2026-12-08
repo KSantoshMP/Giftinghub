@@ -1,0 +1,509 @@
+{
+  "couples": [
+    {
+      "slug": "aarav-priya",
+      "kind": "wedding",
+      "hosts": [
+        "Aarav",
+        "Priya"
+      ],
+      "date": "2027-02-14",
+      "city": "Jaipur",
+      "phone": "+91 98765 43210",
+      "story": "It started with two small glasses of chai at the roadside tea stall outside college, three monsoons of long drives to Nahargarh, and one nervous yes at Amber Fort. We would be honoured to begin this new journey with all of you around us.",
+      "theme": "marigold",
+      "events": [
+        {
+          "id": "ev1",
+          "name": "Mehendi",
+          "date": "2027-02-11",
+          "time": "4:00 PM",
+          "venue": "Shahi Lawn, Hotel Grandeur",
+          "address": "Civil Lines, Jaipur, Rajasthan"
+        },
+        {
+          "id": "ev2",
+          "name": "Haldi",
+          "date": "2027-02-12",
+          "time": "10:00 AM",
+          "venue": "Sharma Niwas",
+          "address": "Civil Lines, Jaipur, Rajasthan"
+        },
+        {
+          "id": "ev3",
+          "name": "Sangeet",
+          "date": "2027-02-13",
+          "time": "7:00 PM",
+          "venue": "Crystal Hall, Hotel Grandeur",
+          "address": "Civil Lines, Jaipur, Rajasthan"
+        },
+        {
+          "id": "ev4",
+          "name": "Wedding & Reception",
+          "date": "2027-02-14",
+          "time": "7:30 PM",
+          "venue": "Crystal Hall, Hotel Grandeur",
+          "address": "Civil Lines, Jaipur, Rajasthan"
+        }
+      ],
+      "goals": [
+        {
+          "id": "g1",
+          "title": "Our Honeymoon in Bali",
+          "description": "Ten days of beaches, temples and sunsets — our first journey as husband and wife.",
+          "icon": "honeymoon",
+          "kind": "fund",
+          "targetAmount": 250000,
+          "contributions": [
+            {
+              "id": "o1u26tn0np6",
+              "guestName": "Meera & Rohan",
+              "amount": 2101,
+              "message": "For the sunset dinner on your first night!",
+              "goalId": "g1",
+              "side": "common",
+              "source": "upi",
+              "createdAt": "2026-12-01T03:10:42.426Z"
+            },
+            {
+              "id": "mqtuoot0np6",
+              "guestName": "Aunt Kavita",
+              "amount": 5001,
+              "message": "Blessings from your aunt — enjoy every moment, dear.",
+              "goalId": "g1",
+              "side": "bride",
+              "source": "cash",
+              "createdAt": "2026-12-02T03:10:42.426Z"
+            },
+            {
+              "id": "ewqf18w0np6",
+              "guestName": "Mummy's brother & family",
+              "amount": 51001,
+              "message": "Our blessing for the couple's first journey together.",
+              "goalId": "g1",
+              "side": "bride",
+              "source": "cash",
+              "createdAt": "2026-12-02T03:10:42.426Z"
+            },
+            {
+              "id": "duelgrz0np6",
+              "guestName": "Team Infosys — Aarav's floor",
+              "amount": 11001,
+              "message": "From your work family. Bring back photos!",
+              "goalId": "g1",
+              "side": "groom",
+              "source": "upi",
+              "createdAt": "2026-12-04T03:10:42.426Z"
+            },
+            {
+              "id": "s7dncxj0np6",
+              "guestName": "Sneha (from London)",
+              "amount": 5101,
+              "message": "Wish I could be there in person! Sending love across the seas.",
+              "goalId": "g1",
+              "side": "common",
+              "source": "nri",
+              "createdAt": "2026-12-05T03:10:42.426Z"
+            },
+            {
+              "id": "wq2vvv00np6",
+              "guestName": "Ritesh & Divya",
+              "amount": 10001,
+              "message": "For the scuba dive! Live it up, you two.",
+              "goalId": "g1",
+              "side": "groom",
+              "source": "upi",
+              "createdAt": "2026-12-06T03:10:42.426Z"
+            }
+          ],
+          "reservations": []
+        },
+        {
+          "id": "g2",
+          "title": "Our First Home",
+          "description": "Help us turn our first 1BHK into a home full of light and laughter.",
+          "icon": "home",
+          "kind": "fund",
+          "targetAmount": 500000,
+          "contributions": [
+            {
+              "id": "6bunv8g0np6",
+              "guestName": "Mr. & Mrs. Iyer",
+              "amount": 51001,
+              "message": "A house becomes a home with love. God bless you both.",
+              "goalId": "g2",
+              "side": "groom",
+              "source": "upi",
+              "createdAt": "2026-11-30T03:10:42.426Z"
+            },
+            {
+              "id": "t6behi50np6",
+              "guestName": "Daddy's office friends",
+              "amount": 21001,
+              "message": "Congratulations from all of us — may your home be full of light.",
+              "goalId": "g2",
+              "side": "bride",
+              "source": "upi",
+              "createdAt": "2026-12-03T03:10:42.426Z"
+            },
+            {
+              "id": "sd579q30np7",
+              "guestName": "Uncle Anand",
+              "amount": 2101,
+              "message": "For the bookshelf, Priya. Read one for me.",
+              "goalId": "g2",
+              "side": "bride",
+              "source": "cash",
+              "createdAt": "2026-12-06T03:10:42.426Z"
+            },
+            {
+              "id": "yfywvz70np7",
+              "guestName": "Cousin Simran",
+              "amount": 5001,
+              "message": "For the balcony garden! Cannot wait to visit.",
+              "goalId": "g2",
+              "side": "groom",
+              "source": "upi",
+              "createdAt": "2026-12-05T03:10:42.426Z"
+            }
+          ],
+          "reservations": []
+        },
+        {
+          "id": "g3",
+          "title": "Kitchen & Home Appliances",
+          "description": "A good mixer, a better coffee machine, and everything in between.",
+          "icon": "kitchen",
+          "kind": "fund",
+          "targetAmount": 75000,
+          "contributions": [
+            {
+              "id": "naumw3r0np7",
+              "guestName": "Aunt Nirmala",
+              "amount": 5001,
+              "message": "So you finally learn to cook, Aarav!",
+              "goalId": "g3",
+              "side": "groom",
+              "source": "cash",
+              "createdAt": "2026-11-29T03:10:42.426Z"
+            },
+            {
+              "id": "mwrtl170np7",
+              "guestName": "Rahul & Family",
+              "amount": 1001,
+              "message": "With love and best wishes.",
+              "goalId": "g3",
+              "side": "common",
+              "source": "upi",
+              "createdAt": "2026-12-05T03:10:42.426Z"
+            },
+            {
+              "id": "d5ova0k0np7",
+              "guestName": "Geeta Aunty (flat 402)",
+              "amount": 2501,
+              "message": "For that coffee machine — you will need it!",
+              "goalId": "g3",
+              "side": "common",
+              "source": "upi",
+              "createdAt": "2026-12-06T03:10:42.426Z"
+            },
+            {
+              "id": "hlt6cz90np7",
+              "guestName": "The Sharma Family",
+              "amount": 11001,
+              "message": "From the whole joint family — with blessings.",
+              "goalId": "g3",
+              "side": "bride",
+              "source": "upi",
+              "createdAt": "2026-12-04T03:10:42.426Z"
+            }
+          ],
+          "reservations": []
+        },
+        {
+          "id": "g4",
+          "title": "Meals for 100 People, In Our Name",
+          "description": "Instead of anything else, feed someone. We will serve at Annapurna Seva Kitchen on our first Sunday as a married couple.",
+          "icon": "charity",
+          "kind": "fund",
+          "targetAmount": 50000,
+          "contributions": [
+            {
+              "id": "c1ot0z20np7",
+              "guestName": "Eldest Uncle",
+              "amount": 11001,
+              "message": "The best gift of all. Proud of you both.",
+              "goalId": "g4",
+              "side": "groom",
+              "source": "cash",
+              "createdAt": "2026-12-02T03:10:42.426Z"
+            },
+            {
+              "id": "ln8r6hz0np7",
+              "guestName": "Aditi",
+              "amount": 1101,
+              "message": "This is so you two. Love it.",
+              "goalId": "g4",
+              "side": "common",
+              "source": "upi",
+              "createdAt": "2026-12-05T03:10:42.426Z"
+            },
+            {
+              "id": "aglfs9k0np7",
+              "guestName": "Dr. & Mrs. Menon",
+              "amount": 2101,
+              "message": "What a beautiful idea. Bless you.",
+              "goalId": "g4",
+              "side": "groom",
+              "source": "upi",
+              "createdAt": "2026-12-03T03:10:42.426Z"
+            }
+          ],
+          "reservations": []
+        },
+        {
+          "id": "g5",
+          "title": "Traditional Dinner Set",
+          "description": "Prefer to hand over a wrapped box at the wedding itself? Reserve this and bring it in person — we would love that too.",
+          "icon": "dinner",
+          "kind": "item",
+          "targetAmount": 8000,
+          "quantity": 2,
+          "contributions": [],
+          "reservations": [
+            {
+              "id": "0mg7zh00np7",
+              "guestName": "Aunt Sudha & family",
+              "side": "bride",
+              "note": "We are bringing the one from Jaipur Blue Pottery — it is packed!",
+              "goalId": "g5",
+              "createdAt": "2026-12-03T03:10:42.426Z"
+            },
+            {
+              "id": "71bkzfv0np7",
+              "guestName": "Uncle Vikram & family",
+              "side": "groom",
+              "note": "Reserving one. Will hand it over at the reception.",
+              "goalId": "g5",
+              "createdAt": "2026-12-05T03:10:42.426Z"
+            }
+          ]
+        }
+      ],
+      "wishes": [
+        {
+          "id": "jggq8i30np7",
+          "guestName": "Sunita Aunty",
+          "message": "May Ganpati Bappa bless this beautiful couple with a lifetime of happiness!",
+          "createdAt": "2026-12-01T03:10:42.426Z"
+        },
+        {
+          "id": "860ph8c0np7",
+          "guestName": "Rohit (best man)",
+          "message": "Aarav, you finally did it. Priya, you are the brave one. See you both on the dance floor!",
+          "createdAt": "2026-12-02T03:10:42.426Z"
+        },
+        {
+          "id": "mqqmsev0np7",
+          "guestName": "Grandma (Naniji)",
+          "message": "May my dear girl always be blessed with happiness. Grandma's love, always.",
+          "createdAt": "2026-12-03T03:10:42.426Z"
+        },
+        {
+          "id": "jtogmgg0np7",
+          "guestName": "The Verma Family",
+          "message": "Two wonderful families become one today. Heartiest congratulations to everyone!",
+          "createdAt": "2026-12-04T03:10:42.426Z"
+        },
+        {
+          "id": "ju18ulg0np7",
+          "guestName": "Ishita",
+          "message": "From college bench partners to this — I am crying already. Congratulations you two!",
+          "createdAt": "2026-12-05T03:10:42.426Z"
+        },
+        {
+          "id": "hcoe7df0np7",
+          "guestName": "Uncle Rakesh",
+          "message": "Wishing you both a life full of love, health and laughter. Save me a plate of paneer tikka!",
+          "createdAt": "2026-12-06T03:10:42.426Z"
+        }
+      ],
+      "rsvps": [
+        {
+          "id": "9dxy4e50np7",
+          "guestName": "Meera & Rohan",
+          "attending": "yes",
+          "createdAt": "2026-12-01T03:10:42.426Z"
+        },
+        {
+          "id": "3gjsa7m0np7",
+          "guestName": "Rohit",
+          "attending": "yes",
+          "createdAt": "2026-12-02T03:10:42.426Z"
+        },
+        {
+          "id": "crihvur0np7",
+          "guestName": "The Iyers",
+          "attending": "yes",
+          "createdAt": "2026-12-03T03:10:42.426Z"
+        },
+        {
+          "id": "9oazbyx0np7",
+          "guestName": "Sneha",
+          "attending": "no",
+          "createdAt": "2026-12-04T03:10:42.426Z"
+        },
+        {
+          "id": "ym2al660np7",
+          "guestName": "Kabir",
+          "attending": "yes",
+          "createdAt": "2026-12-05T03:10:42.426Z"
+        }
+      ],
+      "upiId": "aarav.priya@okicici",
+      "upiName": "Aarav Sharma",
+      "isDemo": true,
+      "createdAt": "2026-11-28T03:10:42.426Z"
+    },
+    {
+      "slug": "anaya-turns-1",
+      "kind": "birthday",
+      "hosts": [
+        "Anaya"
+      ],
+      "milestone": 1,
+      "date": "2027-03-07",
+      "city": "Pune",
+      "phone": "+91 98200 11223",
+      "story": "One year ago, our little Anaya made us a family. Join us for cake, laughter and her very first birthday party — she can now walk, dance a little, and blow out one candle with a lot of help.",
+      "theme": "rose",
+      "events": [
+        {
+          "id": "bev1",
+          "name": "Birthday Party",
+          "date": "2027-03-07",
+          "time": "5:00 PM",
+          "venue": "Society Clubhouse, Maple Residences",
+          "address": "Baner, Pune, Maharashtra"
+        }
+      ],
+      "goals": [
+        {
+          "id": "bg1",
+          "title": "Anaya's First Library",
+          "description": "Picture books and story collections — her first bookshelf, built by everyone who loves her.",
+          "icon": "custom",
+          "kind": "fund",
+          "targetAmount": 8000,
+          "contributions": [
+            {
+              "id": "zfy95mf0np7",
+              "guestName": "Mausi & family",
+              "amount": 1101,
+              "message": "For the books — read her our favourite one!",
+              "goalId": "bg1",
+              "side": "common",
+              "source": "upi",
+              "createdAt": "2026-12-03T03:10:42.427Z"
+            },
+            {
+              "id": "js4jfua0np7",
+              "guestName": "The Deshpandes (flat 402)",
+              "amount": 501,
+              "message": "Happy first birthday, Anaya!",
+              "goalId": "bg1",
+              "side": "common",
+              "source": "upi",
+              "createdAt": "2026-12-05T03:10:42.427Z"
+            }
+          ],
+          "reservations": []
+        },
+        {
+          "id": "bg2",
+          "title": "Toys & Clothes (Bring in Person)",
+          "description": "Prefer a wrapped gift? Reserve one so the little one gets variety, not five identical teddy bears.",
+          "icon": "custom",
+          "kind": "item",
+          "targetAmount": 1500,
+          "quantity": 4,
+          "contributions": [],
+          "reservations": [
+            {
+              "id": "nmhunvx0np7",
+              "guestName": "Nani & Nana",
+              "side": "common",
+              "note": "Bringing the rocking horse!",
+              "goalId": "bg2",
+              "createdAt": "2026-12-04T03:10:42.427Z"
+            }
+          ]
+        }
+      ],
+      "wishes": [
+        {
+          "id": "u9yzv6d0np7",
+          "guestName": "Nani",
+          "message": "Our little princess is one! May she always smile like this.",
+          "createdAt": "2026-12-02T03:10:42.427Z"
+        },
+        {
+          "id": "c0gcrdc0np7",
+          "guestName": "Ananya's playschool friends",
+          "message": "Happy birthday Anaya! See you at the party.",
+          "createdAt": "2026-12-06T03:10:42.427Z"
+        }
+      ],
+      "rsvps": [
+        {
+          "id": "tv2yy2a0np7",
+          "guestName": "Mausi & family",
+          "attending": "yes",
+          "createdAt": "2026-12-03T03:10:42.427Z"
+        },
+        {
+          "id": "yi2f20b0np7",
+          "guestName": "The Deshpandes",
+          "attending": "yes",
+          "createdAt": "2026-12-05T03:10:42.427Z"
+        }
+      ],
+      "upiId": "anaya.parents@okhdfc",
+      "upiName": "Rohan Deshpande",
+      "isDemo": true,
+      "createdAt": "2026-12-01T03:10:42.427Z"
+    }
+  ],
+  "secretGifts": {
+    "aarav-priya": [
+      {
+        "id": "4krc18r0np7",
+        "guestName": "Meera & Rohan",
+        "description": "Jaipur Blue Pottery dinner set",
+        "approxValue": 8500,
+        "createdAt": "2026-12-02T03:10:42.427Z"
+      },
+      {
+        "id": "7jjgozg0np7",
+        "guestName": "Aunt Kavita",
+        "description": "Gold bangles for Priya, from Tanishq",
+        "approxValue": 52000,
+        "createdAt": "2026-12-03T03:10:42.427Z"
+      },
+      {
+        "id": "n3angtg0np7",
+        "guestName": "Team Infosys — Aarav's floor",
+        "description": "Pooled envelope + a hand-written scrapbook from the team",
+        "approxValue": 21001,
+        "createdAt": "2026-12-05T03:10:42.427Z"
+      },
+      {
+        "id": "hmosxek0np7",
+        "guestName": "Cousin Simran",
+        "description": "Balcony garden starter kit — pots, seeds, tools",
+        "approxValue": 4000,
+        "createdAt": "2026-12-06T03:10:42.427Z"
+      }
+    ]
+  }
+}
