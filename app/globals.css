@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #6d1a36;
+  --color-maroon-deep: #4d0f26;
+  --color-gold: #c9a227;
+  --color-gold-soft: #e6c25f;
+  --color-gold-pale: #f3e3ae;
+  --color-marigold: #e8871e;
+  --color-cream: #fff8ee;
+  --color-peacock: #12525c;
+  --color-ink: #3b1f2c;
+  --color-ink-soft: #7a5563;
+
+  --font-display: var(--font-yatra), Georgia, serif;
+  --font-body: var(--font-mukta), "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-mukta), "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- Screen-size friendliness ---------- */
+/* Very small phones: shrink the whole type scale a little so headings,
+   cards and buttons fit without cramping. Laptop/PC sizes stay as they
+   were (16px root, unchanged). */
+@media (max-width: 380px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+/* ---------- Invitation theme variables ---------- */
+.invitation {
+  --th-main: #6d1a36;
+  --th-deep: #4d0f26;
+  --th-gold: #c9a227;
+  --th-gold-soft: #e6c25f;
+  --th-cream: #fff8ee;
+  --th-accent: #e8871e;
+  --th-on-dark: #f7e8c9;
+}
+.invitation.theme-peacock {
+  --th-main: #12525c;
+  --th-deep: #0b3941;
+  --th-gold: #c9a227;
+  --th-gold-soft: #e6c25f;
+  --th-cream: #f0f7f6;
+  --th-accent: #cf7112;
+  --th-on-dark: #dcefeb;
+}
+.invitation.theme-rose {
+  --th-main: #9d2a4f;
+  --th-deep: #6e1a37;
+  --th-gold: #c99250;
+  --th-gold-soft: #e3b57f;
+  --th-cream: #fdf3f5;
+  --th-accent: #c2527a;
+  --th-on-dark: #f7dfe8;
+}
+
+/* ---------- Shared decorative bits ---------- */
+.gold-grad-text {
+  background: linear-gradient(120deg, #b08a1e 0%, #e6c25f 30%, #f6e7ac 50%, #d4af37 70%, #b08a1e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* darker gold gradient for use on light/cream backgrounds (better contrast) */
+.gold-grad-text-dark {
+  background: linear-gradient(120deg, #8a6914 0%, #c9a227 40%, #b08a1e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.card-frame {
+  border: 1.5px solid rgba(201, 162, 39, 0.65);
+  box-shadow:
+    inset 0 0 0 5px var(--th-cream, #fff8ee),
+    inset 0 0 0 6.5px rgba(201, 162, 39, 0.45),
+    0 18px 45px -18px rgba(77, 15, 38, 0.45);
+}
+
+.paper-texture {
+  background-image:
+    radial-gradient(rgba(201, 162, 39, 0.07) 1px, transparent 1.4px),
+    radial-gradient(rgba(109, 26, 54, 0.05) 1px, transparent 1.4px);
+  background-size: 26px 26px, 38px 38px;
+  background-position: 0 0, 13px 19px;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fade-up 0.7s ease both; }
+.fade-up-1 { animation: fade-up 0.7s 0.12s ease both; }
+.fade-up-2 { animation: fade-up 0.7s 0.24s ease both; }
+.fade-up-3 { animation: fade-up 0.7s 0.36s ease both; }
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(3deg); }
+}
+.float-slow { animation: float-slow 7s ease-in-out infinite; }
+
+@keyframes flame {
+  0%, 100% { transform: scale(1) translateY(0); opacity: 1; }
+  50% { transform: scale(1.08) translateY(-1px); opacity: 0.88; }
+}
+.flame { animation: flame 1.6s ease-in-out infinite; transform-origin: center bottom; }
+
+@keyframes spin-slower {
+  to { transform: rotate(360deg); }
+}
+.spin-slower { animation: spin-slower 90s linear infinite; }
+
+/* progress bar shimmer */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.progress-fill {
+  background-image: linear-gradient(100deg, var(--th-gold, #c9a227) 30%, #f3e3ae 50%, var(--th-gold, #c9a227) 70%);
+  background-size: 200% 100%;
+  animation: shimmer 3.2s linear infinite;
+}
+
+::selection {
+  background: rgba(201, 162, 39, 0.4);
+}
