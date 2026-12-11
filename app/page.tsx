@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Diya, Mandala, Toran, LotusDivider, GaneshaLine } from "@/components/ornaments";
-import { FlipCard } from "@/components/FlipCard";
+import { FeatureCard } from "@/components/FeatureCard";
 
 function HeroCard() {
   return (
@@ -224,19 +224,20 @@ export default function Home() {
 
       {/* ---------- Why ---------- */}
       {/* Mobile: 2 columns x 3 rows, all six cards in one phone screen,
-          gutters between rows and columns, tap to flip for the full text. */}
+          gutters between rows and columns. Cards are static: icon, title
+          and full text are shown directly — no flip animation. */}
       <section id="why" className="scroll-mt-16 border-y border-gold/20 bg-white/60">
         <div className="mx-auto flex min-h-[calc(100dvh-4rem)] max-w-6xl flex-col px-3 py-5 sm:px-6 sm:py-10 md:min-h-0 md:block md:py-20 lg:py-24">
           <div className="text-center">
             <h2 className="font-display text-2xl text-maroon sm:text-3xl md:text-4xl">Why couples love Shagun</h2>
             <LotusDivider className="mt-2 text-gold md:mt-4" />
             <p className="mt-2 hidden max-w-2xl mx-auto text-ink-soft md:mt-4 md:block">
-              The first registry built the Indian way — not a copy of American wedding sites. Tap a card to flip it.
+              The first registry built the Indian way — not a copy of American wedding sites.
             </p>
           </div>
           <div className="mt-3 grid flex-1 grid-cols-2 grid-rows-[repeat(3,minmax(6rem,1fr))] gap-2.5 sm:mt-4 sm:gap-3 md:mt-12 md:grid-cols-3 md:auto-rows-auto md:gap-6">
             {FEATURES.map((f, i) => (
-              <FlipCard
+              <FeatureCard
                 key={f.title}
                 title={f.title}
                 body={f.body}
